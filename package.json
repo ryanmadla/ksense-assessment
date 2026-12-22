@@ -1,0 +1,23 @@
+{
+  "name": "ksense-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript healthcare API assessment client",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.test.json",
+    "test": "npm run build && vitest run",
+    "test:watch": "vitest",
+    "evaluate": "npm run build && node --env-file=.env dist/index.js evaluate",
+    "submit": "npm run build && node --env-file=.env dist/index.js submit"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
+  }
+}
